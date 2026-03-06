@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\david\\Documents\\Programacion\\C#\\unab\\Parcial1Programacion1G2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{553EF58E-D78E-49A8-9D1B-DD39BAC5454D}|Parcial1Programacion1G2\\Parcial1Programacion1G2.csproj|c:\\users\\david\\documents\\programacion\\c#\\unab\\parcial1programacion1g2\\parcial1programacion1g2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{553EF58E-D78E-49A8-9D1B-DD39BAC5454D}|Parcial1Programacion1G2\\Parcial1Programacion1G2.csproj|solutionrelative:parcial1programacion1g2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{553EF58E-D78E-49A8-9D1B-DD39BAC5454D}|Parcial1Programacion1G2\\Parcial1Programacion1G2.csproj|c:\\users\\david\\documents\\programacion\\c#\\unab\\parcial1programacion1g2\\parcial1programacion1g2\\moto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{553EF58E-D78E-49A8-9D1B-DD39BAC5454D}|Parcial1Programacion1G2\\Parcial1Programacion1G2.csproj|solutionrelative:parcial1programacion1g2\\moto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{553EF58E-D78E-49A8-9D1B-DD39BAC5454D}|Parcial1Programacion1G2\\Parcial1Programacion1G2.csproj|c:\\users\\david\\documents\\programacion\\c#\\unab\\parcial1programacion1g2\\parcial1programacion1g2\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{553EF58E-D78E-49A8-9D1B-DD39BAC5454D}|Parcial1Programacion1G2\\Parcial1Programacion1G2.csproj|solutionrelative:parcial1programacion1g2\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Moto.cs",
+              "DocumentMoniker": "C:\\Users\\david\\Documents\\Programacion\\C#\\unab\\Parcial1Programacion1G2\\Parcial1Programacion1G2\\Moto.cs",
+              "RelativeDocumentMoniker": "Parcial1Programacion1G2\\Moto.cs",
+              "ToolTip": "C:\\Users\\david\\Documents\\Programacion\\C#\\unab\\Parcial1Programacion1G2\\Parcial1Programacion1G2\\Moto.cs",
+              "RelativeToolTip": "Parcial1Programacion1G2\\Moto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:06:04.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Carro.cs",
+              "DocumentMoniker": "C:\\Users\\david\\Documents\\Programacion\\C#\\unab\\Parcial1Programacion1G2\\Parcial1Programacion1G2\\Carro.cs",
+              "RelativeDocumentMoniker": "Parcial1Programacion1G2\\Carro.cs",
+              "ToolTip": "C:\\Users\\david\\Documents\\Programacion\\C#\\unab\\Parcial1Programacion1G2\\Parcial1Programacion1G2\\Carro.cs",
+              "RelativeToolTip": "Parcial1Programacion1G2\\Carro.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:05:08.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\david\\Documents\\Programacion\\C#\\unab\\Parcial1Programacion1G2\\Parcial1Programacion1G2\\Program.cs",
+              "RelativeDocumentMoniker": "Parcial1Programacion1G2\\Program.cs",
+              "ToolTip": "C:\\Users\\david\\Documents\\Programacion\\C#\\unab\\Parcial1Programacion1G2\\Parcial1Programacion1G2\\Program.cs",
+              "RelativeToolTip": "Parcial1Programacion1G2\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T01:47:31.028Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

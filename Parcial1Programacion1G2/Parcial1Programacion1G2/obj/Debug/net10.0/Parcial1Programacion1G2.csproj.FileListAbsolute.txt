@@ -1,0 +1,14 @@
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\bin\Debug\net10.0\Parcial1Programacion1G2.exe
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\bin\Debug\net10.0\Parcial1Programacion1G2.deps.json
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\bin\Debug\net10.0\Parcial1Programacion1G2.runtimeconfig.json
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\bin\Debug\net10.0\Parcial1Programacion1G2.dll
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\bin\Debug\net10.0\Parcial1Programacion1G2.pdb
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\obj\Debug\net10.0\Parcial1Programacion1G2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\obj\Debug\net10.0\Parcial1Programacion1G2.AssemblyInfoInputs.cache
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\obj\Debug\net10.0\Parcial1Programacion1G2.AssemblyInfo.cs
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\obj\Debug\net10.0\Parcial1Programacion1G2.csproj.CoreCompileInputs.cache
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\obj\Debug\net10.0\Parcial1Programacion1G2.dll
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\obj\Debug\net10.0\refint\Parcial1Programacion1G2.dll
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\obj\Debug\net10.0\Parcial1Programacion1G2.pdb
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\obj\Debug\net10.0\Parcial1Programacion1G2.genruntimeconfig.cache
+C:\Users\david\Documents\Programacion\C#\unab\Parcial1Programacion1G2\Parcial1Programacion1G2\obj\Debug\net10.0\ref\Parcial1Programacion1G2.dll
